@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flask Sample</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Flask Demo App</h1>
+
+<form action="/submit" method="POST">
+    <input type="text" name="username" placeholder="Enter name">
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
